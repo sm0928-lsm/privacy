@@ -30,8 +30,13 @@ title: Privacy Policy / 개인정보처리방침 — 싹둑 (Square Snip)
 ## 3. 기기에만 저장되는 정보
 설정(언어, 소리 등), 진행 중인 판, 컬렉션 진행 상황은 이용자의 기기에만 저장됩니다.
 
-## 4. 보관 및 삭제
-랭킹 기록과 플레이 기록은 서비스 제공 기간 동안 보관합니다. 삭제를 원하시면 위 이메일로 닉네임과 요청 내용을 보내 주세요. 확인되는 대로 해당 기록을 삭제합니다. 앱을 삭제하면 기기에 저장된 정보는 모두 지워집니다.
+## 4. 보관 및 삭제 (데이터 삭제 요청)
+랭킹 기록과 플레이 기록은 서비스 제공 기간 동안 보관합니다. **싹둑(Square Snip) / Offrule Games**의 데이터 삭제는 다음 단계로 요청할 수 있습니다.
+1. **offrulegames@gmail.com** 으로 이메일을 보냅니다. 제목: "싹둑 데이터 삭제 요청"
+2. 본문에 랭킹에 표시되는 **닉네임**을 적습니다(닉네임을 바꾼 적이 있으면 아는 만큼 모두).
+3. 확인되면 **7일 이내**에 해당 기기의 랭킹 기록(닉네임·점수)과 플레이 기록을 모두 삭제하고 이메일로 알려 드립니다. 삭제 후 따로 보관하는 데이터는 없습니다.
+
+광고와 관련해 Google이 처리하는 정보는 Google 계정 설정 또는 기기 설정(광고 ID 재설정·삭제)에서 관리할 수 있습니다. 앱을 삭제하면 기기에 저장된 정보는 모두 지워집니다.
 
 ## 5. 제3자 제공 및 처리 위탁
 - **Supabase**: 랭킹·플레이 기록 저장(클라우드 데이터베이스)
@@ -75,8 +80,13 @@ In regions where consent is required, such as the EEA and the UK, Google's conse
 ## 3. Information stored only on your device
 Your settings (language, sound), the game in progress, and your collection progress stay on your device.
 
-## 4. Retention and deletion
-Leaderboard records and play records are kept while the App is offered. To request deletion, email the address above with your nickname and request, and we will delete the records. Uninstalling the App removes all data stored on your device.
+## 4. Retention and deletion (data deletion requests)
+Leaderboard records and play records are kept while the App is offered. To request deletion of your data from **Square Snip (싹둑) / Offrule Games**:
+1. Email **offrulegames@gmail.com** with the subject "Square Snip data deletion request".
+2. Include the **nickname** shown on the leaderboard (and any previous nicknames you remember).
+3. Once confirmed, we delete that device's leaderboard records (nickname and scores) and play records **within 7 days** and reply by email. We keep no data after deletion.
+
+Information processed by Google for advertising can be managed in your Google account settings or device settings (reset or delete your advertising ID). Uninstalling the App removes all data stored on your device.
 
 ## 5. Sharing and service providers
 - **Supabase**: storing leaderboard and play records (cloud database)
