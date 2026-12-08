@@ -4,7 +4,7 @@ title: Privacy Policy / 개인정보처리방침 — 싹둑 (Square Snip)
 
 # 개인정보처리방침 (한국어)
 
-시행일: 2026년 12월 6일 (이전 버전: 2026년 11월 18일)
+시행일: 2026년 12월 8일 (이전 버전: 2026년 12월 6일 — 데이터 삭제 요청 방법만 바뀜)
 
 "싹둑 — 한 칼 퍼즐"(이하 "앱")은 개인 개발자 **Offrule Games**이 제공합니다. 문의: **offrulegames@gmail.com**
 
@@ -32,8 +32,8 @@ title: Privacy Policy / 개인정보처리방침 — 싹둑 (Square Snip)
 
 ## 4. 보관 및 삭제 (데이터 삭제 요청)
 랭킹 기록과 플레이 기록은 서비스 제공 기간 동안 보관합니다. **싹둑(Square Snip) / Offrule Games**의 데이터 삭제는 다음 단계로 요청할 수 있습니다.
-1. **offrulegames@gmail.com** 으로 이메일을 보냅니다. 제목: "싹둑 데이터 삭제 요청"
-2. 본문에 랭킹에 표시되는 **닉네임**을 적습니다(닉네임을 바꾼 적이 있으면 아는 만큼 모두).
+1. 앱의 **설정 → 개인정보처리방침 → 데이터 삭제 요청**을 누르면, 이 기기의 **기기 코드**가 적힌 이메일이 자동으로 작성됩니다. 그대로 보내면 됩니다.
+2. 앱을 쓸 수 없으면 **offrulegames@gmail.com** 으로 직접 이메일을 보냅니다. 제목: "싹둑 데이터 삭제 요청". 본문에 기기 코드(설정 → 개인정보처리방침에 표시)를 적어 주세요. 기기 코드를 모르면 랭킹에 표시되는 닉네임을 적어 주시면 확인해 드립니다.
 3. 확인되면 **7일 이내**에 해당 기기의 랭킹 기록(닉네임·점수)과 플레이 기록을 모두 삭제하고 이메일로 알려 드립니다. 삭제 후 따로 보관하는 데이터는 없습니다.
 
 광고와 관련해 Google이 처리하는 정보는 Google 계정 설정 또는 기기 설정(광고 ID 재설정·삭제)에서 관리할 수 있습니다. 앱을 삭제하면 기기에 저장된 정보는 모두 지워집니다.
@@ -54,7 +54,7 @@ title: Privacy Policy / 개인정보처리방침 — 싹둑 (Square Snip)
 
 # Privacy Policy (English)
 
-Effective date: December 6, 2026 (previous version: November 18, 2026)
+Effective date: December 8, 2026 (previous version: December 6, 2026 — only the data deletion request method changed)
 
 "Square Snip" (Korean title "싹둑 — 한 칼 퍼즐", the "App") is provided by an individual developer, **Offrule Games**. Contact: **offrulegames@gmail.com**
 
@@ -82,8 +82,8 @@ Your settings (language, sound), the game in progress, and your collection progr
 
 ## 4. Retention and deletion (data deletion requests)
 Leaderboard records and play records are kept while the App is offered. To request deletion of your data from **Square Snip (싹둑) / Offrule Games**:
-1. Email **offrulegames@gmail.com** with the subject "Square Snip data deletion request".
-2. Include the **nickname** shown on the leaderboard (and any previous nicknames you remember).
+1. In the app, tap **Settings → Privacy Policy → Request data deletion**. An email containing this device's **device code** is prepared for you; just send it.
+2. If you cannot use the app, email **offrulegames@gmail.com** with the subject "Square Snip data deletion request" and include your device code (shown in Settings → Privacy Policy). If you do not know it, include the nickname shown on the leaderboard and we will verify it with you.
 3. Once confirmed, we delete that device's leaderboard records (nickname and scores) and play records **within 7 days** and reply by email. We keep no data after deletion.
 
 Information processed by Google for advertising can be managed in your Google account settings or device settings (reset or delete your advertising ID). Uninstalling the App removes all data stored on your device.
